@@ -1,0 +1,121 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.star{
+    height: 100vh;
+    width: 100%;
+  background-image: url('app.jpg') ; /* path adjust karein */
+       background-repeat: no-repeat;
+       background-position: center;
+       background-size: cover;
+       display: flex;
+       
+       justify-content:right;
+       
+       
+}
+.btn1{
+    margin-top: 10px;
+    margin-right: 70px;
+    border: 2px solid;
+    font-weight: 500;
+}
+.btn2{
+    margin-top: 10px;
+    margin-right: 100px;
+    border: 2px solid;
+    font-weight: 500;
+}
+
+.wel{
+    color:rgb(37, 160, 209);
+    font-family: 'Times New Roman', Times, serif;
+}
+.container{
+     margin: 35px 100px 20px 100px;  
+}
+.msg-h{
+    color: rgb(16, 79, 47);
+    font-family: 'Times New Roman', Times, serif;
+    display: flex;
+    justify-content: center;
+}
+.sign-h{
+    color: rgb(10, 27, 87);
+    font-family: 'Times New Roman', Times, serif;
+    display: flex;
+    justify-content: center;
+    padding-top: 20px;
+}
+.msg-btn{
+    display: flex;
+    justify-content: center;
+    background-color: rgb(15, 79, 47);
+}
+.msg{
+    opacity: 0.8;
+    height: 100vh;
+    width: 100%;
+  background-image: url('message.png') ; /* path adjust karein */
+       background-repeat: no-repeat;
+       background-position: center;
+       background-size: cover;
+}
+.text{
+    background-color: transparent;
+    opacity: 0.5;
+}
+.sign{
+    margin: 0;
+    opacity: 0.7;
+    height: 100vh;
+    width: 100%;
+  background-image: url('sign.png') ; /* path adjust karein */
+       background-repeat: no-repeat;
+       background-position: center;
+       background-size: cover;
+}
+.card{
+    display: flex;
+    
+    margin: 10px 10px 10px 10px;
+}
+ul {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.log{
+    margin-left: 110px;
+}
+.prediction-title {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #2c3e50;
+    margin-top: 20px;
+    font-family: 'Arial', sans-serif;
+}
+.exercise-title {
+    text-align: center;
+    font-size: 2rem;
+    color: #34495e;
+    margin-bottom: 30px;
+    font-family: 'Arial', sans-serif;
+}
+body {
+    background-color: #89EEFE;
+    padding: 20px;
+}
+.card-o{
+    background-color:#1ECBE1;
+}
+.alert{
+    font-size:0.5 rem;
+    font-family:'Times New Roman', Times, serif;
+    color:#2c3e50;
+    background-color: red;
+}

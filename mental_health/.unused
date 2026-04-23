@@ -1,0 +1,4 @@
+# This folder contains mental health related code and models
+# Appears to be a separate project from the main app
+# The main app uses models/best_model for text classification
+# Can be moved to a separate folder or archived

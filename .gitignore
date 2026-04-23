@@ -1,0 +1,22 @@
+# Ignore Node.js dependencies
+node_modules/
+
+# Ignore dataset files and folders
+**/data/
+**/Dataset/
+**/*.csv
+**/*.json
+
+# Ignore Python virtual environments
+venv/
+.env
+
+# Ignore nested git repositories and generated data folders
+**/.git/
+mental_health/mental_health_app/ai/AI-POWERED-PERSONALIZED-TUTOR-SYSTEM/
+mental_health/mental_health_app/ai/Documents/
+mental_health/mental_health_app/ai/Documents/trading/
+
+# Ignore model weights and checkpoint files
+**/model/
+**/*.safetensors
